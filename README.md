@@ -14,25 +14,25 @@ x install git-lfs
 
 ## Code insight
 
-Total: **72,410** lines of code across **457** files in the top 5 languages.
+Total: **72,415** lines of code across **457** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 42,257 | 5,292 | 8,466 | 291 |
 | Sh | 25,158 | 2,623 | 7,367 | 122 |
-| AsciiDoc | 2,992 | 0 | 658 | 36 |
+| AsciiDoc | 2,997 | 0 | 660 | 36 |
 | Makefile | 487 | 218 | 80 | 2 |
 | Ruby | 443 | 60 | 47 | 6 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.6 / 10**
+Overall score: **6.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 3/15 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.8.1` (2026-10-22)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-01
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 14,632 · **Forks**: 2,290 · **Open issues**: 3,277 · **Contributors**: 237
+- **Stars**: 14,635 · **Forks**: 2,290 · **Open issues**: 3,277 · **Contributors**: 237
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 2112 · **Open PRs**: 65 · **Closed issues**: 2821 · **Open issues**: 456 · **Commits**: 9866
+- **Releases**: 97 · **Merged PRs**: 2115 · **Open PRs**: 63 · **Closed issues**: 2822 · **Open issues**: 455 · **Commits**: 9874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 4 | 17 | 0 | 5 | 9 |
-| last60d | 2026-10-01 | 1 | 8 | 29 | 1 | 10 | 33 |
-| 90d | 2026-09-01 | 1 | 11 | 32 | 3 | 13 | 46 |
-| last180d | 2026-06-03 | 2 | 43 | 41 | 14 | 22 | 139 |
-| 360d | 2025-12-05 | 2 | 86 | 45 | 45 | 37 | 287 |
-| last720d | 2024-12-10 | 5 | 146 | 51 | 102 | 85 | 739 |
+| 30d | 2026-11-01 | 0 | 6 | 13 | 0 | 5 | 12 |
+| last60d | 2026-10-02 | 1 | 11 | 27 | 1 | 9 | 37 |
+| 90d | 2026-09-02 | 1 | 14 | 30 | 2 | 13 | 50 |
+| last180d | 2026-06-04 | 2 | 46 | 39 | 15 | 21 | 143 |
+| 360d | 2025-12-06 | 2 | 89 | 43 | 46 | 36 | 291 |
+| last720d | 2024-12-11 | 5 | 148 | 49 | 103 | 82 | 746 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for git-lfs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:21:09Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:42:10Z._

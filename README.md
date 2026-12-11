@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,656 · **Forks**: 2,297 · **Open issues**: 3,279 · **Contributors**: 238
+- **Stars**: 14,656 · **Forks**: 2,298 · **Open issues**: 3,280 · **Contributors**: 238
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 2117 · **Open PRs**: 65 · **Closed issues**: 2823 · **Open issues**: 456 · **Commits**: 9883
+- **Releases**: 97 · **Merged PRs**: 2117 · **Open PRs**: 67 · **Closed issues**: 2823 · **Open issues**: 457 · **Commits**: 9883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 8 | 14 | 0 | 5 | 14 |
-| last60d | 2026-10-11 | 1 | 13 | 27 | 1 | 10 | 38 |
-| 90d | 2026-09-11 | 1 | 16 | 32 | 2 | 15 | 52 |
-| last180d | 2026-06-13 | 2 | 42 | 41 | 16 | 22 | 139 |
-| 360d | 2025-12-15 | 2 | 90 | 45 | 44 | 37 | 295 |
-| last720d | 2024-12-20 | 5 | 149 | 51 | 102 | 81 | 745 |
+| 30d | 2026-11-11 | 0 | 8 | 16 | 0 | 6 | 14 |
+| last60d | 2026-10-12 | 1 | 13 | 29 | 1 | 11 | 38 |
+| 90d | 2026-09-12 | 1 | 16 | 34 | 2 | 16 | 52 |
+| last180d | 2026-06-14 | 2 | 42 | 43 | 16 | 23 | 139 |
+| 360d | 2025-12-16 | 2 | 90 | 47 | 41 | 38 | 295 |
+| last720d | 2024-12-21 | 5 | 149 | 53 | 102 | 82 | 744 |
 
 ## Release assets
 
@@ -99,4 +99,4 @@ Install metadata for git-lfs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:58:04Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:12:38Z._

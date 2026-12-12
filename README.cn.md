@@ -48,22 +48,22 @@ x install git-lfs
 
 ## 流行度
 
-- **Star**: 14,656 · **Fork**: 2,298 · **开放 issue**: 3,280 · **贡献者**: 238
+- **Star**: 14,658 · **Fork**: 2,298 · **开放 issue**: 3,280 · **贡献者**: 238
 
 ## 累计统计
 
-- **发布数**: 97 · **已合并 PR**: 2117 · **开放 PR**: 67 · **已关闭 issue**: 2823 · **开放 issue**: 457 · **提交数**: 9883
+- **发布数**: 97 · **已合并 PR**: 2117 · **开放 PR**: 68 · **已关闭 issue**: 2823 · **开放 issue**: 457 · **提交数**: 9883
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 8 | 16 | 0 | 6 | 14 |
-| last60d | 2026-10-12 | 1 | 13 | 29 | 1 | 11 | 38 |
-| 90d | 2026-09-12 | 1 | 16 | 34 | 2 | 16 | 52 |
-| last180d | 2026-06-14 | 2 | 42 | 43 | 16 | 23 | 139 |
-| 360d | 2025-12-16 | 2 | 90 | 47 | 41 | 38 | 295 |
-| last720d | 2024-12-21 | 5 | 149 | 53 | 102 | 82 | 744 |
+| 30d | 2026-11-12 | 0 | 8 | 17 | 0 | 5 | 14 |
+| last60d | 2026-10-13 | 1 | 13 | 30 | 1 | 11 | 38 |
+| 90d | 2026-09-13 | 1 | 16 | 35 | 2 | 16 | 52 |
+| last180d | 2026-06-15 | 2 | 42 | 44 | 16 | 23 | 139 |
+| 360d | 2025-12-17 | 2 | 90 | 48 | 40 | 38 | 295 |
+| last720d | 2024-12-22 | 5 | 148 | 54 | 102 | 82 | 744 |
 
 ## Release 资产
 
@@ -90,6 +90,25 @@ x install git-lfs
 | [hashes.asc](https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/hashes.asc) | 22.7 KiB | `other` |
 | [sha256sums.asc](https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/sha256sums.asc) | 2.6 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/git-lfs) 上共有 **236** 个发行版报告此项目。**55** 个 ✅ 已是最新上游版本，**154** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.8.1` | ✅ latest |
+| Debian 14 | `3.8.1` | ✅ latest |
+| Debian 13 | `3.6.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.4.1` | ⚠️ outdated |
+| Arch | `3.8.1` | ✅ latest |
+| Homebrew | `3.8.1` | ✅ latest |
+| Fedora rawhide | `3.7.1` | ⚠️ outdated |
+| Nix unstable | `3.8.1` | ✅ latest |
+| Void | `3.7.1` | ⚠️ outdated |
+| Alpine edge | `3.8.1` | ✅ latest |
+| openSUSE Tumbleweed | `3.8.1` | ✅ latest |
+
 ## 改进这些数据
 
 git-lfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `git-lfs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +118,4 @@ git-lfs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:12:40Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:37:33Z._

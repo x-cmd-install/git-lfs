@@ -14,6 +14,39 @@
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_24_05
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.5.1
+  origversion: null
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - twey@twey.co.uk
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.6.1
+  origversion: null
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - twey@twey.co.uk
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.7.1
+  origversion: null
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - twey@twey.co.uk
+  licenses:
+    - MIT
 - repo: eurolinux_9
   subrepo: appstream
   srcname: git-lfs
@@ -30,6 +63,17 @@
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_25_11
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.7.1
+  origversion: null
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - twey@twey.co.uk
+  licenses:
+    - MIT
 - repo: eurolinux_9
   subrepo: appstream
   srcname: git-lfs
@@ -61,6 +105,12 @@
     - ssgelm@debian.org
   categories:
     - misc
+- repo: pld
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: newest
 - repo: raspbian_stable
   subrepo: main
   srcname: git-lfs
@@ -76,6 +126,24 @@
     - ssgelm@debian.org
   categories:
     - misc
+- repo: almalinux_9
+  subrepo: AppStream
+  srcname: git-lfs
+  binnames:
+    - git-lfs-debugsource
+    - git-lfs-debuginfo
+    - git-lfs
+  visiblename: git-lfs
+  version: 3.7.1
+  origversion: 3.7.1-6.el9_9.1
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: raspbian_testing
   subrepo: main
   srcname: git-lfs
@@ -100,7 +168,7 @@
     - git-lfs
   visiblename: git-lfs
   version: 3.7.1
-  origversion: 3.7.1-6.el9_9.1
+  origversion: 3.7.1-6.el9_9.2
   status: outdated
   summary: Git extension for versioning large files
   maintainers:
@@ -109,20 +177,86 @@
     - MIT
   categories:
     - Unspecified
-- repo: almalinux_8
-  subrepo: AppStream
+- repo: stalix
+  srcname: bin/git/lfs
+  binname: bin/git/lfs
+  visiblename: bin/git/lfs
+  version: 3.8.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/git/lfs
+  binname: bin/git/lfs
+  visiblename: bin/git/lfs
+  version: 3.8.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: chimera
+  subrepo: user
+  srcname: git-lfs
+  binname: git-lfs-bashcomp
+  visiblename: git-lfs-bashcomp
+  version: 3.7.1
+  origversion: 3.7.1-r8
+  status: outdated
+  summary: Git extension for versioning large files (bash completions)
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: git-lfs
+  binname: git-lfs-bash-completion
+  visiblename: git-lfs-bash-completion
+  version: 3.4.1
+  origversion: 3.4.1-r3
+  status: outdated
+  summary: Bash completions for git-lfs
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: git-lfs
+  binname: git-lfs-doc
+  visiblename: git-lfs-doc
+  version: 3.4.1
+  origversion: 3.4.1-r3
+  status: outdated
+  summary: Git extension for versioning large files (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: git-lfs
+  binname: git-lfs-doc
+  visiblename: git-lfs-doc
+  version: 3.7.1
+  origversion: 3.7.1-r8
+  status: outdated
+  summary: Git extension for versioning large files (documentation)
+  licenses:
+    - MIT
+- repo: starkos
+  subrepo: extra
   srcname: git-lfs
   visiblename: git-lfs
-  version: 3.4.1
-  origversion: 3.4.1-6.el8_10
-  status: outdated
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: newest
   summary: Git extension for versioning large files
   maintainers:
-    - packager@almalinux.org
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+    - starkos@disroot.org
 - repo: almalinux_9
   subrepo: AppStream
   srcname: git-lfs
@@ -141,6 +275,45 @@
     - MIT
   categories:
     - Unspecified
+- repo: alpine_3_19
+  subrepo: community
+  srcname: git-lfs
+  binname: git-lfs-fish-completion
+  visiblename: git-lfs-fish-completion
+  version: 3.4.1
+  origversion: 3.4.1-r3
+  status: outdated
+  summary: Fish completions for git-lfs
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: git-lfs
+  binname: git-lfs-zsh-completion
+  visiblename: git-lfs-zsh-completion
+  version: 3.4.1
+  origversion: 3.4.1-r3
+  status: outdated
+  summary: Zsh completions for git-lfs
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: git-lfs
+  binname: git-lfs
+  visiblename: git-lfs
+  version: 3.5.1
+  origversion: 3.5.1-r4
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: git-lfs
   visiblename: git-lfs
@@ -236,6 +409,20 @@
   srcname: git-lfs
   visiblename: git-lfs
   version: 3.4.1
+  origversion: 3.4.1-15.el8_10
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.4.1
   origversion: 3.4.1-2.el8_10
   status: outdated
   summary: Git extension for versioning large files
@@ -279,6 +466,20 @@
   visiblename: git-lfs
   version: 3.4.1
   origversion: 3.4.1-5.el8_10
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.4.1
+  origversion: 3.4.1-6.el8_10
   status: outdated
   summary: Git extension for versioning large files
   maintainers:
@@ -348,71 +549,6 @@
   visiblename: git-lfs
   version: 3.4.1
   origversion: 3.4.1-r3
-  status: outdated
-  summary: Git extension for versioning large files
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: git-lfs
-  binname: git-lfs-bash-completion
-  visiblename: git-lfs-bash-completion
-  version: 3.4.1
-  origversion: 3.4.1-r3
-  status: outdated
-  summary: Bash completions for git-lfs
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: git-lfs
-  binname: git-lfs-doc
-  visiblename: git-lfs-doc
-  version: 3.4.1
-  origversion: 3.4.1-r3
-  status: outdated
-  summary: Git extension for versioning large files (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: git-lfs
-  binname: git-lfs-fish-completion
-  visiblename: git-lfs-fish-completion
-  version: 3.4.1
-  origversion: 3.4.1-r3
-  status: outdated
-  summary: Fish completions for git-lfs
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: git-lfs
-  binname: git-lfs-zsh-completion
-  visiblename: git-lfs-zsh-completion
-  version: 3.4.1
-  origversion: 3.4.1-r3
-  status: outdated
-  summary: Zsh completions for git-lfs
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: git-lfs
-  binname: git-lfs
-  visiblename: git-lfs
-  version: 3.5.1
-  origversion: 3.5.1-r4
   status: outdated
   summary: Git extension for versioning large files
   maintainers:
@@ -1225,28 +1361,6 @@
 - repo: chimera
   subrepo: user
   srcname: git-lfs
-  binname: git-lfs-bashcomp
-  visiblename: git-lfs-bashcomp
-  version: 3.7.1
-  origversion: 3.7.1-r8
-  status: outdated
-  summary: Git extension for versioning large files (bash completions)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: git-lfs
-  binname: git-lfs-doc
-  visiblename: git-lfs-doc
-  version: 3.7.1
-  origversion: 3.7.1-r8
-  status: outdated
-  summary: Git extension for versioning large files (documentation)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: git-lfs
   binname: git-lfs-fishcomp
   visiblename: git-lfs-fishcomp
   version: 3.7.1
@@ -1301,21 +1415,6 @@
   licenses:
     - AGPL-3
 - repo: debian_12
-  subrepo: bookworm/main
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-    - golang-github-git-lfs-git-lfs-dev
-  visiblename: git-lfs
-  version: 3.3.0
-  origversion: 3.3.0-1+deb12u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-- repo: debian_12
   subrepo: bookworm-security/main
   srcname: git-lfs
   binnames:
@@ -1324,6 +1423,21 @@
   visiblename: git-lfs
   version: 3.3.0
   origversion: 3.3.0-1+deb12u2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - golang-github-git-lfs-git-lfs-dev
+  visiblename: git-lfs
+  version: 3.3.0
+  origversion: 3.3.0-1+deb12u1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -1545,6 +1659,22 @@
   categories:
     - Unspecified
 - repo: fedora_41
+  subrepo: updates
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - git-lfs-debuginfo
+    - git-lfs-debugsource
+  visiblename: git-lfs
+  version: 3.7.1
+  origversion: 3.7.1-1.fc41
+  status: outdated
+  summary: Git extension for versioning large files
+  licenses:
+    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_41
   subrepo: release
   srcname: git-lfs
   binnames:
@@ -1559,7 +1689,7 @@
     - MIT AND BSD-3-Clause
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_42
   subrepo: updates
   srcname: git-lfs
   binnames:
@@ -1568,7 +1698,7 @@
     - git-lfs-debugsource
   visiblename: git-lfs
   version: 3.7.1
-  origversion: 3.7.1-1.fc41
+  origversion: 3.7.1-1.fc42
   status: outdated
   summary: Git extension for versioning large files
   licenses:
@@ -1590,33 +1720,17 @@
     - MIT AND BSD-3-Clause
   categories:
     - Unspecified
-- repo: openmandriva_6_0
-  subrepo: main/release
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-  visiblename: git-lfs
-  version: 3.6.0
-  origversion: 3.6.0-1
-  status: outdated
-  summary: Large File Storage support for git
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - MIT
-  categories:
-    - Development/Tools
-- repo: fedora_42
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: git-lfs
   binnames:
     - git-lfs
     - git-lfs-debuginfo
     - git-lfs-debugsource
   visiblename: git-lfs
-  version: 3.7.1
-  origversion: 3.7.1-1.fc42
-  status: outdated
+  version: 3.7.0
+  origversion: 3.7.0-1.fc43
+  status: legacy
   summary: Git extension for versioning large files
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
@@ -1638,7 +1752,7 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_44
   subrepo: release
   srcname: git-lfs
   binnames:
@@ -1646,9 +1760,9 @@
     - git-lfs-debuginfo
     - git-lfs-debugsource
   visiblename: git-lfs
-  version: 3.7.0
-  origversion: 3.7.0-1.fc43
-  status: legacy
+  version: 3.7.1
+  origversion: 3.7.1-4.fc44
+  status: outdated
   summary: Git extension for versioning large files
   licenses:
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
@@ -1664,22 +1778,6 @@
   visiblename: git-lfs
   version: 3.7.1
   origversion: 3.7.1-6.fc44
-  status: outdated
-  summary: Git extension for versioning large files
-  licenses:
-    - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_44
-  subrepo: release
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-    - git-lfs-debuginfo
-    - git-lfs-debugsource
-  visiblename: git-lfs
-  version: 3.7.1
-  origversion: 3.7.1-4.fc44
   status: outdated
   summary: Git extension for versioning large files
   licenses:
@@ -1765,6 +1863,16 @@
     - MIT
   categories:
     - dev-vcs
+- repo: msys2_ucrt64
+  srcname: mingw-w64-git-lfs
+  binname: mingw-w64-ucrt-x86_64-git-lfs
+  visiblename: mingw-w64-ucrt-x86_64-git-lfs
+  version: 3.8.1
+  origversion: 3.8.1-1
+  status: newest
+  summary: An open source Git extension for versioning large files (mingw-w64)
+  licenses:
+    - spdx:MIT
 - repo: gentoo
   srcname: dev-vcs/git-lfs
   visiblename: dev-vcs/git-lfs
@@ -2037,60 +2145,6 @@
   summary: An open source Git extension for versioning large files (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: msys2_ucrt64
-  srcname: mingw-w64-git-lfs
-  binname: mingw-w64-ucrt-x86_64-git-lfs
-  visiblename: mingw-w64-ucrt-x86_64-git-lfs
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: newest
-  summary: An open source Git extension for versioning large files (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.5.1
-  origversion: null
-  status: outdated
-  summary: Git extension for versioning large files
-  maintainers:
-    - twey@twey.co.uk
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.6.1
-  origversion: null
-  status: outdated
-  summary: Git extension for versioning large files
-  maintainers:
-    - twey@twey.co.uk
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.7.1
-  origversion: null
-  status: outdated
-  summary: Git extension for versioning large files
-  maintainers:
-    - twey@twey.co.uk
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.7.1
-  origversion: null
-  status: outdated
-  summary: Git extension for versioning large files
-  maintainers:
-    - twey@twey.co.uk
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: git-lfs
   visiblename: git-lfs
@@ -2163,6 +2217,22 @@
   summary: Git extension for versioning large files
   maintainers:
     - silvan@openmamba.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Tools
+- repo: openmandriva_6_0
+  subrepo: main/release
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+  visiblename: git-lfs
+  version: 3.6.0
+  origversion: 3.6.0-1
+  status: outdated
+  summary: Large File Storage support for git
+  maintainers:
+    - bero@lindev.ch
   licenses:
     - MIT
   categories:
@@ -2255,7 +2325,7 @@
     - git-lfs-debugsource
   visiblename: git-lfs
   version: 3.8.1
-  origversion: 3.8.1-1.1
+  origversion: 3.8.1-1.2
   status: newest
   summary: Git extension for versioning large files
   licenses:
@@ -2275,7 +2345,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: git-lfs
   binnames:
     - git-lfs
@@ -2290,7 +2360,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: git-lfs
   binnames:
     - git-lfs
@@ -2335,7 +2405,7 @@
   binname: git-lfs
   visiblename: devel/git-lfs
   version: 3.7.1
-  origversion: 3.7.1nb14
+  origversion: 3.7.1nb15
   status: outdated
   summary: Git extension for versioning large files
   maintainers:
@@ -2354,12 +2424,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pld
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: newest
 - repo: ravenports
   srcname: git-lfs
   binname: git-lfs
@@ -2447,6 +2511,20 @@
   srcname: git-lfs
   visiblename: git-lfs
   version: 3.4.1
+  origversion: 3.4.1-15.el8_10
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: git-lfs
+  visiblename: git-lfs
+  version: 3.4.1
   origversion: 3.4.1-2.el8_10
   status: outdated
   summary: Git extension for versioning large files
@@ -2512,16 +2590,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: starkos
-  subrepo: extra
-  srcname: git-lfs
-  visiblename: git-lfs
-  version: 3.8.1
-  origversion: 3.8.1-1
-  status: newest
-  summary: Git extension for versioning large files
-  maintainers:
-    - starkos@disroot.org
 - repo: rocky_8
   subrepo: AppStream
   srcname: git-lfs
@@ -2578,6 +2646,24 @@
   visiblename: git-lfs
   version: 3.7.1
   origversion: 3.7.1-6.el9_9.1
+  status: outdated
+  summary: Git extension for versioning large files
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: rocky_9
+  subrepo: AppStream
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - git-lfs-debuginfo
+    - git-lfs-debugsource
+  visiblename: git-lfs
+  version: 3.7.1
+  origversion: 3.7.1-6.el9_9.2
   status: outdated
   summary: Git extension for versioning large files
   maintainers:
@@ -2677,28 +2763,6 @@
     - MIT
   categories:
     - build-tools
-- repo: stalix
-  srcname: bin/git/lfs
-  binname: bin/git/lfs
-  visiblename: bin/git/lfs
-  version: 3.8.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/git/lfs
-  binname: bin/git/lfs
-  visiblename: bin/git/lfs
-  version: 3.8.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: t2
   srcname: git-lfs
   visiblename: git-lfs
@@ -2727,7 +2791,7 @@
   srcname: git-lfs
   visiblename: git-lfs
   version: 3.4.1
-  origversion: 3.4.1-14.el8_10
+  origversion: 3.4.1-15.el8_10
   status: outdated
   summary: Git extension for versioning large files
   licenses:
@@ -2909,6 +2973,23 @@
     - wonkru-dev@proton.me
 - repo: eurolinux_9
   subrepo: baseos
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - git-lfs-debuginfo
+    - git-lfs-debugsource
+  visiblename: git-lfs
+  version: 2.13.3
+  origversion: 2.13.3-5.el9_0
+  status: legacy
+  summary: Git extension for versioning large files
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
   srcname: git-lfs
   binnames:
     - git-lfs
@@ -3129,23 +3210,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-    - git-lfs-debuginfo
-    - git-lfs-debugsource
-  visiblename: git-lfs
-  version: 2.13.3
-  origversion: 2.13.3-5.el9_0
-  status: legacy
-  summary: Git extension for versioning large files
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: git-lfs
@@ -3176,22 +3240,6 @@
     - net
   vulnerable: true
 - repo: pardus_21
-  subrepo: main
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-    - golang-github-git-lfs-git-lfs-dev
-  visiblename: git-lfs
-  version: 2.13.2
-  origversion: 2.13.2-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pardus_21
   subrepo: updates/main
   srcname: git-lfs
   binnames:
@@ -3200,6 +3248,22 @@
   visiblename: git-lfs
   version: 2.13.2
   origversion: 2.13.2-1+deb11u2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - ssgelm@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - golang-github-git-lfs-git-lfs-dev
+  visiblename: git-lfs
+  version: 2.13.2
+  origversion: 2.13.2-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -3238,22 +3302,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: git-lfs
-  binnames:
-    - git-lfs
-    - golang-github-git-lfs-git-lfs-dev
-  visiblename: git-lfs
-  version: 3.0.2
-  origversion: 3.0.2-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - ssgelm@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_22_04
   subrepo: jammy-updates/universe
   srcname: git-lfs
   binnames:
@@ -3265,6 +3313,22 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - ssgelm@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: git-lfs
+  binnames:
+    - git-lfs
+    - golang-github-git-lfs-git-lfs-dev
+  visiblename: git-lfs
+  version: 3.0.2
+  origversion: 3.0.2-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - ssgelm@debian.org
   categories:
     - universe/misc

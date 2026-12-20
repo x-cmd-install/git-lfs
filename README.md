@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,670 · **Forks**: 2,303 · **Open issues**: 3,283 · **Contributors**: 238
+- **Stars**: 14,670 · **Forks**: 2,302 · **Open issues**: 3,284 · **Contributors**: 238
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 2117 · **Open PRs**: 78 · **Closed issues**: 2823 · **Open issues**: 460 · **Commits**: 9883
+- **Releases**: 97 · **Merged PRs**: 2117 · **Open PRs**: 77 · **Closed issues**: 2823 · **Open issues**: 461 · **Commits**: 9883
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 8 | 24 | 0 | 6 | 13 |
-| last60d | 2026-10-20 | 1 | 10 | 38 | 1 | 13 | 29 |
-| 90d | 2026-09-20 | 1 | 15 | 44 | 1 | 18 | 47 |
-| last180d | 2026-06-22 | 2 | 42 | 53 | 16 | 26 | 121 |
-| 360d | 2025-12-24 | 2 | 87 | 57 | 39 | 41 | 286 |
-| last720d | 2024-12-29 | 5 | 148 | 63 | 102 | 78 | 743 |
+| 30d | 2026-11-20 | 0 | 7 | 22 | 0 | 7 | 13 |
+| last60d | 2026-10-21 | 1 | 10 | 37 | 1 | 13 | 29 |
+| 90d | 2026-09-21 | 1 | 15 | 43 | 1 | 18 | 47 |
+| last180d | 2026-06-23 | 2 | 41 | 52 | 16 | 27 | 121 |
+| 360d | 2025-12-25 | 2 | 87 | 56 | 39 | 42 | 286 |
+| last720d | 2024-12-30 | 5 | 148 | 62 | 102 | 79 | 743 |
 
 ## Release assets
 
@@ -90,6 +90,25 @@ Lowest-scoring checks:
 | [hashes.asc](https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/hashes.asc) | 22.7 KiB | `other` |
 | [sha256sums.asc](https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/sha256sums.asc) | 2.6 KiB | `other` |
 
+## Distribution status
+
+Reported by **241** distros on [repology.org](https://repology.org/project/git-lfs). **57** are ✅ on the latest upstream release, **156** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.8.1` | ✅ latest |
+| Debian 14 | `3.8.1` | ✅ latest |
+| Debian 13 | `3.6.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.4.1` | ⚠️ outdated |
+| Arch | `3.8.1` | ✅ latest |
+| Homebrew | `3.8.1` | ✅ latest |
+| Fedora rawhide | `3.7.1` | ⚠️ outdated |
+| Nix unstable | `3.8.1` | ✅ latest |
+| Void | `3.8.1` | ✅ latest |
+| Alpine edge | `3.8.1` | ✅ latest |
+| openSUSE Tumbleweed | `3.8.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for git-lfs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-lfs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +118,4 @@ Install metadata for git-lfs lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:15:07Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:03:26Z._
